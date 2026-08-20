@@ -1,0 +1,46 @@
+#fundo {
+    position: relative;
+    width:90%;
+    height:520px;
+    background-color: rgb(168, 230, 230);
+    margin:auto;
+    text-align: center;
+
+}
+#div1 {
+    position: relative;
+    width: 10%;
+    height: 100px;
+    background-color: rgb(98, 0, 255);
+    float: left;
+}
+#div2 {
+    position: relative;
+    width:90%;
+    height: 100px;
+    background-color: rgb(224, 37, 37);
+    float: left;
+}
+#div3 {
+      position: relative;
+    width: 100%;
+    height: 40px;
+    background-color: rgb(72, 255, 0);
+    clear: left;
+}
+#div4 {
+      position: relative;
+    width: 100%;
+    height: 400px;
+    background-color: rgb(255, 217, 0);
+    border: 6px solid rgb(255, 0, 0);
+    box-sizing: border-box; /* box-sizing: border-box; faz com que a div4 não ultrapasse o tamanho do fundo, mesmo com a borda */
+    float: left;
+}
+#div5 {
+      position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: rgb(126, 121, 121);
+    float: left;
+}

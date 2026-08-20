@@ -1,0 +1,66 @@
+#fundo{
+    position: relative;
+    width:90%;
+    height: 670px;
+    background-color: rgb(110, 146, 146);
+    margin:auto;
+    text-align: center;
+}
+#div1{  /* TOPO*/
+    position: relative;
+    width: 100%;
+    height: 100px;
+    background-color: rgb(68, 91, 194);
+    float: left;
+    text-align: center;
+}
+#div2{ /* LE*/
+    position: relative;
+    width: 20%;
+    height: 520px;
+    background-color: rgb(47, 220, 233);
+    float: left;
+}
+#div4 { /* CONTEUDO */
+    position: relative;
+    width: 60%;
+    height: 520px;
+    background-color: rgb(51, 29, 71);
+    float: left;
+
+}
+#div3 {   /* lD*/
+    position: relative;
+    width: 20%;
+    height: 200px;
+    background-color: rgb(47, 220, 233);
+    float: left;
+}
+#div5 { /* RODAPÉ*/
+    position: relative;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(68, 91, 194);
+    float: left;
+}
+#div6, #div7 {  /*QUADROS*/
+    position: relative;
+    width: 18%;
+    height: 140px;
+    background-color: rgb(246, 247, 252);
+    float: left;
+    margin:10px;
+
+}
+#absoluta1 { /* IMAGEM1*/
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    top: 400px;
+    left: 850px;
+    z-index: 2;
+}
+img{
+    width: 180px;
+    height: 180px;
+}

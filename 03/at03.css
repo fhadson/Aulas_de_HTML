@@ -1,0 +1,123 @@
+#fundo {
+    position: relative;
+    width: 90%;
+    height: 670px;
+    background-color: #d68787;
+    text-align:center;
+    margin:auto;
+}
+#header {
+    position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: rgb(0, 0, 0);
+    color:azure;
+    float: left;
+
+}
+#navegacao {
+    position: relative;
+    width: 100%;
+    height: 40px;
+    color:aliceblue;
+    background-color: rgb(8, 24, 97);
+    clear: left;
+    text-align: center;
+}
+#nav1 {
+    position: relative;
+    width: 20%;
+    height: 400px;
+    color:aliceblue;
+    background-color: rgb(25, 51, 167);
+    float: left;
+    text-align: center;
+}
+#header2 {
+    position: relative;
+    width: 55%;
+    height: 30px;
+    background-color: rgb(248, 246, 246);
+    color:rgb(10, 10, 10);
+    float: left;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top:0px;
+        margin-bottom: 5px;
+}
+#div3 {
+    position: relative;
+    width: 55%;
+    height: 100px;
+    background-color: rgb(97, 53, 3);
+    color:rgb(250, 246, 246);
+    float: left;
+    margin: 20px;
+    margin-bottom: 5px;
+}
+#paragrafo {
+    position: relative;
+    width: 55%;
+    height: 70px;
+    background-color: rgb(158, 171, 185);
+    color:rgb(3, 3, 3);
+    float: left;
+    margin: 20px;
+    margin-top: 0px;
+    margin-left:
+    text-align: justify;    
+}
+#div4{
+    position: relative;
+    width: 10%;
+    height: 50px;
+    color:aliceblue;
+    background-color: rgb(52, 54, 61);
+    float: left;    
+    text-align: center;
+    margin-left: 45px;
+    margin-top: 6px;
+}
+#div5{
+    position: relative;
+    width: 10%;
+    height: 50px;
+    color:aliceblue;
+    background-color: rgb(52, 54, 61);
+    float: right;    
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 6px;
+     margin-right: 40px;
+}
+#div6{
+    position: relative;
+    width: 10%;
+    height: 50px;
+    color:aliceblue;
+    background-color: rgb(52, 54, 61);
+    float: right;    
+    text-align: center;
+    margin-left: 20px;
+    margin-top: 6px;
+    margin-right: 130px;
+}
+
+#nav2{
+    position: relative;
+    width: 20%;
+    height: 400px;
+    color:aliceblue;
+    background-color: rgb(250, 5, 140);
+    float:right;
+    text-align: center;
+}
+#footer {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    color:aliceblue;
+    background-color: rgb(5, 5, 5);
+    clear: left;
+    text-align: center;
+}
