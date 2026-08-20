@@ -1,0 +1,26 @@
+#div1{ position: relative; /* relative não usa top e left */
+    width: 150px; 
+    height: 180px; 
+    background-color: rgb(201, 223, 79); 
+    border: 10px solid rgb(209, 65, 65); 
+    text-align  : center;
+     float: left; 
+
+}
+#div3{ position: relative; /* relative não usa top e left */
+    width: 150px; 
+    height: 180px; 
+    background-color: rgb(64, 55, 187); 
+    border: 10px solid rgb(0, 255, 136); 
+    text-align  : center;
+        clear: left; /* quebra a sequecia de*/
+ 
+}
+#div2{ position: relative; /* relative não usa top e left */
+    width: 150px; 
+    height: 180px; 
+    background-color: rgb(218, 67, 167); 
+    border: 10px solid rgb(186, 216, 54); 
+    text-align  : center;
+    float: left;  /* float: left; faz com que a div3 fique ao lado da div2, e não embaixo dela */
+}
