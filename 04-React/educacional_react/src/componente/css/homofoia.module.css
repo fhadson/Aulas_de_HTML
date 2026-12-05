@@ -1,0 +1,46 @@
+.ho{
+ width: 100%;
+height: auto;
+    position:relative;
+    clear: left;
+    background-color:rgb(254, 240, 255);
+    margin:10px;
+}
+.ho{
+width:100%;
+height:auto;
+}
+.imgPrin{
+    display:flex;
+    justify-content:center;
+    align-content:center ;
+}
+.imgPrin img{
+
+width:1200px;
+height:600px;
+    border: 5px solid rgb(196, 93, 158);
+    margin: 30px;
+
+   
+}
+.textoPrin{
+width: 80%;
+height: auto;
+    
+}
+.textoPrin {
+    font-size: 20px;
+    display:flex;
+    flex-direction: column;
+margin-left: 200px;
+}
+.textoPrin hr{
+margin: 5px 0; 
+border-top: 1px solid #000;
+border: 0;
+}
+.textoPrin h1{
+    background-color: rgb(238, 132, 150);
+    width: 14%;
+}

@@ -1,0 +1,24 @@
+.sectiontwo{
+    width:97%;
+    height: auto;
+    background-color:rgb(219, 223, 236);
+    display:flex;
+    justify-content:space-around;
+    padding: 20px;
+}
+
+.cards{
+    margin: 30px;
+    display:flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content:space-around;
+    background-color:rgb(193, 177, 156);
+    width: 400px;
+    height: 200px;  
+    
+    
+}
+.cards img{
+    width:40%;
+}

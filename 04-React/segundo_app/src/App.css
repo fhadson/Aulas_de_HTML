@@ -1,0 +1,33 @@
+main{
+  position:relative;  
+  width: 90%;
+  height: 1000px;
+  margin: auto;
+  background-color: bisque;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-around;
+  
+
+}
+
+h1{
+  text-align: center;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 50px;
+
+}
+img{
+  width:400px;
+  height: 300px;
+}
+.caixa{
+  width: 80%;
+  height: auto;
+  margin: auto;
+  background-color: aquamarine;
+  border-radius:15px;
+
+}
+

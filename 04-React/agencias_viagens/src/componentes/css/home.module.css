@@ -1,0 +1,22 @@
+.meio{
+    width: 100%;
+    height: 740px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+        margin: 40px;
+}
+
+.texto {
+    max-width: 500px;
+    margin: 40px;
+}
+
+.meio img {
+    max-width: 600px;
+    height: auto;
+      margin: 40px;
+    
+}

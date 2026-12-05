@@ -1,0 +1,23 @@
+/* CORREÇÃO: Adicionado o ponto (.) para indicar que é uma classe */
+.sectionthree {
+    background-color: rgb(157, 50, 7);
+    width: 100%;
+    height: auto;
+    border-top: 10px solid rgb(176, 88, 88);
+     border-bottom: 10px solid rgb(176, 88, 88);
+     display:flex;
+    justify-content: space-around;
+    flex-direction: row;
+}
+
+.quadro {
+    width: 40%;
+    height: 360px;
+    text-align: center;
+    display:flex;
+    justify-content: space-around;
+    flex-direction: row;
+    margin: 30px;
+    background-color: rgb(176, 88, 88);
+    padding: 20px;
+}

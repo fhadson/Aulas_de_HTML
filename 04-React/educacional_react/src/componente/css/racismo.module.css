@@ -1,0 +1,53 @@
+.RacisMain{
+    width: 100%;
+    height: auto;
+    position:relative;
+    clear: left;
+    background-color:aliceblue;
+   
+    padding-top: 30px;
+   
+}
+.RacisMain p{
+     font-size:30px;
+}
+.imgracis{
+    margin:100px;
+}
+.textoSobre{
+width: 80%;
+height: auto;
+}
+.textoSobre hr{
+margin: 5px 0; 
+border-top: 1px solid #000;
+border: 0;
+}
+.textoSobre div{
+
+    font-size: 20px;
+    display:flex;
+    flex-direction: column;
+   
+margin-left: 200px;
+}
+.imgMain{
+width: 100%;
+margin: 80px;
+height: auto;
+     display:flex;
+     justify-content: center;
+     align-content: center;
+
+}
+.imgMain img{ 
+width:1200px;
+height: auto;
+    border-left:10px solid rgb(112, 63, 40);
+    border-top:10px solid rgb(112, 63, 40);
+    border-bottom:10px solid rgb(221, 138, 99);
+    border-right:10px solid rgb(221, 138, 99);
+}
+
+h1, b{
+    color: linear-gradient(90deg,rgba(230, 156, 122, 1) 0%, rgb(71, 36, 9) 100%);}

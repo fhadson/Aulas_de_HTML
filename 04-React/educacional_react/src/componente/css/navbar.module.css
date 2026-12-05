@@ -1,0 +1,55 @@
+.navMain{
+    position: relative;
+    width: 100%;
+    height: 90px;
+    background-color:rgb(44, 40, 74);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+.navList li:hover a{
+    
+    
+    background-color: #fff;
+    color:rgb(5, 5, 133);
+
+    padding: 5px;
+    border-radius: 5px;
+
+}
+.logoEnav img{
+    width: 70px;
+    height: 70px;
+}
+
+.logoEnav{
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.navList {
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+    padding:30px;
+   
+}
+ 
+.navList li {
+
+    display: flex;
+    align-items: center;
+}
+
+.navList a {
+
+    color: #fff;
+    text-decoration: none;
+
+}
+

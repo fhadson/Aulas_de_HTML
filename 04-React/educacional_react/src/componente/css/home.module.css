@@ -1,0 +1,123 @@
+.homeMain{
+width:100%;
+height: auto;
+    position:relative;
+    
+    background: radial-gradient(circle,rgba(147, 230, 245, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, bold;
+}
+.homeMain p{
+     font-size:30px;
+}
+.classesImagens {
+width:100%;
+height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom:80px;  
+    background-color: rgb(19, 94, 134) ; 
+  
+}
+    
+.classesImagens div:hover{
+    border: 5px solid rgb(179, 48, 48)
+    ;
+    transform: scaleY(1.1);
+
+}
+.classesImagens div{
+width: 350px;
+height: 400px;
+    margin: 30px;
+    background-color: rgb(35, 107, 184);
+    color:white;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    cursor:pointer;
+    transition: all 0.5s ease;
+    border: 5px solid rgb(196, 233, 250);
+}
+.classesImagens img{
+width: 320px;
+height: 300px;
+margin-top: 10px;
+}
+
+.textoHome h1,h2{
+width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.textoTwo{
+width: 80%;
+height: auto;
+  margin: top 70px;
+  
+ display:flex;
+ flex-direction: row;
+
+    
+}
+.textoTwo{
+    margin-left: 200px;
+    
+}
+.textoTwo div{
+       display: flex;
+    flex-direction: column;
+    justify-content: center;
+  
+    font-size: 20px;
+    
+
+
+}
+.textoTwo hr{
+margin: 5px 0; 
+border-top: 1px solid #000;
+border: 0;
+}
+.imgTxt img{
+width:100%;
+    margin-left: 40px;
+}
+.mais p{
+    font-size: 30px;
+}
+.mais{
+width:140px;
+height:50px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    margin-top: 100px;
+    
+    background-color: aliceblue;
+    padding: 5px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman',bold;
+    font-weight: bold;
+    
+
+}
+.textoHome{
+    margin: 40px;
+    display:flex;
+    flex-direction: row;
+    background-color: rgb(113, 168, 182);
+    color: white;
+
+}
+
+
+
+   
+   
+    
+
