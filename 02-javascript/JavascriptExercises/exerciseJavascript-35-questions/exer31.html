@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let salarioSeu =parseFloat(prompt("Digite seu salário minimo:ex: 1900.00 "))
+        let salariomin = 1621.00
+        
+    if ( salarioSeu <0) {
+        document.write("Digite um salário válido.");
+    } else {
+        let quantidadeSalarios = salarioSeu / salariomin
+        document.write(
+            "Seu salário equivale a " + quantidadeSalarios.toFixed(2) + "  salários mínimos."
+        )}
+
+
+    </script>
+</body>
+</html>

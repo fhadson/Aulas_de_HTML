@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let aluno =prompt("Digite o nome do aluno: ")
+        let mv = prompt("Digite o turno (M para Matutino, V para Vespertino): ").toLowerCase()
+        if (mv == "m"){
+            document.write("Bom dia, "+ aluno)
+        }
+        else if( mv == "v"){
+            document.write("Boa tarde, "+ aluno)
+        }
+        else{
+            document.write("VALOR INVÁLIDO" )
+        }
+    </script>
+</body>
+</html>

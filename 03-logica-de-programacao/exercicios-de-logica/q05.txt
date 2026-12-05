@@ -1,0 +1,7 @@
+a) Inteiro: representa contagens exatas de unidades sem valores fracionários.
+
+b) Real: armazena números decimais para medições contínuas.
+
+c) Caractere: armazena sequências de texto e letras.
+
+d) Logico: guarda apenas dois estados possíveis (verdadeiro ou falso).

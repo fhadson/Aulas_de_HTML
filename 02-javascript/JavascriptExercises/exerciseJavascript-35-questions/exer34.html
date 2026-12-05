@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let nome =prompt("Digite o nome do aluno: ")
+        let idade = parseInt(prompt("Qual sua idade? "))
+        
+        switch(true){
+            case( idade >= 18 && idade <70):
+                document.write(nome + "  obrigatório votar")
+            break;
+            case (idade >15 && idade <18 || idade >70):
+                 document.write(nome + "  facultativo a votação")
+                 break;
+
+        
+        }
+
+
+
+
+    </script>
+</body>
+</html>
