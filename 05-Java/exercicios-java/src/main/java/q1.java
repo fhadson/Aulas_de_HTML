@@ -1,6 +1,5 @@
- import java.util.*;
 import java.util.Scanner;
-public class Main {
+public class q1 {
     public static void main(String[] args) {
         Scanner sc = new Scanner (System.in);
         float n1 , n2;
